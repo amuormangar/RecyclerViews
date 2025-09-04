@@ -1,4 +1,4 @@
-package com.daniella.recyclerviews
+package com.amuor.recyclerviews.modal
 
 data class Post(
     val title: String,

@@ -1,12 +1,13 @@
-package com.daniella.recyclerviews.ui
+package com.amuor.recyclerviews.ui
 
+import android.R
 import android.annotation.SuppressLint
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.daniella.recyclerviews.R
+import com.amuor.recyclerviews.R
 
 class NamesRvAdapter (val names: List<String>):RecyclerView.Adapter<NamesViewHolder>(){
     @SuppressLint("SuspiciousIndentation")

@@ -1,11 +1,15 @@
-package com.daniella.recyclerviews
+package com.amuor.recyclerviews.ui
+
+import android.R
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.amuor.recyclerviews.modal.Comment
 
-class CommentRvAdapter(private val comments: List<Comment>) :
+
+class CommentRvAdapter(private var comments: List<Comment>) :
     RecyclerView.Adapter<CommentRvAdapter.CommentViewHolder>() {
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): CommentViewHolder {
@@ -27,5 +31,11 @@ class CommentRvAdapter(private val comments: List<Comment>) :
         val tvCommentName: TextView = itemView.findViewById(R.id.tvCommentName)
         val tvCommentEmail: TextView = itemView.findViewById(R.id.tvCommentEmail)
         val tvCommentBody: TextView = itemView.findViewById(R.id.tvCommentBody)
+    }
+
+    // Helper method to update comments list
+    fun updateComments(newComments: List<Comment>) {
+        comments = newComments
+        notifyDataSetChanged()
     }
 }

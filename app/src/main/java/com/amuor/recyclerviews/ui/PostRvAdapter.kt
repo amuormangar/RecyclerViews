@@ -1,4 +1,4 @@
-package com.daniella.recyclerviews.ui
+package com.amuor.recyclerviews.ui
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -9,8 +9,8 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.cardview.widget.CardView
 import androidx.recyclerview.widget.RecyclerView
-import com.daniella.recyclerviews.Post
-import com.daniella.recyclerviews.R
+import com.amuor.recyclerviews.modal.Post
+import com.amuor.recyclerviews.R
 
 
 class PostsRvAdapter(val context: Context, val posts: List<Post>) : RecyclerView.Adapter<PostsViewHolder>() {
@@ -40,10 +40,7 @@ class PostsRvAdapter(val context: Context, val posts: List<Post>) : RecyclerView
             intent.putExtra("POST_ID",currentPost.id)
             context.startActivity(intent)
         }
-
-//        or
 //        holder.tvUserId.text = currentPost.userId.toString()
-
     }
 }
 

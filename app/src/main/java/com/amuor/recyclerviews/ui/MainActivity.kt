@@ -1,18 +1,14 @@
-package com.daniella.recyclerviews
+package com.amuor.recyclerviews.ui
 
-import android.annotation.SuppressLint
+import android.R
 import android.os.Bundle
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
-import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.recyclerview.widget.GridLayoutManager
-import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.amuor.recyclerviews.R
 
 class MainActivity : AppCompatActivity() {
     lateinit var rvNames: RecyclerView
@@ -31,7 +27,7 @@ class MainActivity : AppCompatActivity() {
     override fun onResume(){
         super.onResume()
         rvNames = findViewById(R.id.rvNames)
-        val names = listOf("Anne","Andrew","Ruby","James","Rebeccah","Umutoni","Angela","Daniella","Thomas", "Linn","Shaline","Berissa")
+        val names = listOf("Sharon","Gune","Aluel","James","John","Esther","Samuel","Nani","Thomas", "Mary","Hani","Lavin")
         val namesAdapter = NamesRvAdapter(names)
         rvNames.layoutManager = GridLayoutManager(this,3)
         rvNames.adapter = namesAdapter
